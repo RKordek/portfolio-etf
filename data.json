@@ -1,72 +1,72 @@
 {
-  "updatedAt": "2026-11-12T22:07:21.487537+01:00",
+  "updatedAt": "2026-11-25T22:04:07.595769+01:00",
   "quotes": {
     "IE000U9ODG19": {
-      "price": 8.158,
+      "price": 7.644,
       "currency": "EUR",
       "symbol": "5J50.DE"
     },
     "IE00BQT3WG13": {
-      "price": 5.25,
+      "price": 4.944,
       "currency": "USD",
       "symbol": "CNYA.L"
     },
     "XS2115336336": {
-      "price": 151.72,
+      "price": 139.02,
       "currency": "PLN",
       "symbol": "ETCGLDRMAU.WA"
     },
     "IE000IQQEL77": {
-      "price": 79.0,
+      "price": 63.42,
       "currency": "PLN",
       "symbol": "ETFHANCPPR.WA"
     },
     "LU0496786574": {
-      "price": 313.95,
+      "price": 296.9,
       "currency": "PLN",
       "symbol": "ETFSP500.WA"
     },
     "IE00BKM4GZ66": {
-      "price": 45.448,
+      "price": 40.723,
       "currency": "EUR",
       "symbol": "IS3N.DE"
     },
     "IE000LCKJ888": {
-      "price": 17.394,
+      "price": 14.69,
       "currency": "EUR",
       "symbol": "PAIW.DE"
     },
     "IE00B3WJKG14": {
-      "price": 43.87,
+      "price": 38.25,
       "currency": "EUR",
       "symbol": "QDVE.DE"
     },
     "IE00BMC38736": {
-      "price": 95.31,
+      "price": 72.52,
       "currency": "USD",
       "symbol": "SMH.L"
     },
     "IE00B4L5Y983": {
-      "price": 109.94,
+      "price": 102.43,
       "currency": "GBP",
       "symbol": "SWDA.L"
     },
     "IE00B6YX5D40": {
-      "price": 90.64,
+      "price": 89.4,
       "currency": "USD",
       "symbol": "UDVD.L"
     },
     "IE00B4ND3602": {
-      "price": 56.68,
+      "price": 51.23,
       "currency": "GBP",
       "symbol": "SGLN.L"
     }
   },
   "fxRates": {
-    "USD": 3.98228,
-    "GBP": 5.27136,
-    "EUR": 4.40267,
-    "PLN": 1.0
+    "EUR": 4.4705,
+    "GBP": 5.34338,
+    "PLN": 1.0,
+    "USD": 4.0726
   },
   "successfulQuotes": 12
 }
